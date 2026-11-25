@@ -1,0 +1,36 @@
+main {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 2rem;
+}
+
+.destaque{
+    grid-column: 1 / -1; /*pra ocupar toda a parte*/
+}
+
+.noticias{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap:1.5rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (min-width: 768px) {
+  .menu {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+a:focus, button:focus{
+    outline: 3px solid #ff2dca;
+    outline-offset: 2px;
+}
+
+body{
+    background-color: #0c380c;
+}
