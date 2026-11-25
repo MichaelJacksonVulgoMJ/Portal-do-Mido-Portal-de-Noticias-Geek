@@ -1,14 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Cadastro - Portal do Mido</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
-    <h1>CADASTRO/LOGIN</h1>
+    <header>
+        <a href="index.html"><img src="../imagens/logo.png" alt="Logo do Portal do Mido"></a>
+        <h2>Crie sua conta para acompanhar as novidades</h2>
+        <nav>
+            <ul>
+                <li><a href="animes.html">Animes</a></li>
+                <li><a href="jogos.html">Jogos</a></li>
+                <li><a href="filmes.html">Filmes</a></li>
+            </ul>
+        </nav>
+        <a href="cadastro.html">Cadastre-se</a>
+    </header>
+    <h1>CADASTRO</h1>
+    <form id="form-cadastro">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" required>
+        <label for="email">E-mail</label>
+        <input type="email" id="email" required>
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" required>
+        <label for="confirma">Confirmar senha</label>
+        <input type="password" id="confirma" required>
+        <button type="submit">Cadastrar</button>
+        <p id="mensagem" role="alert"></p>
+    </form>
     <footer>
         <p>&copy; 2026 Portal do Mido. Todos os direitos reservados</p>
     </footer>
+    <script src="../scripts/script.js"></script>
 </body>
 </html>

@@ -1,19 +1,61 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Filmes/Series</title>
+    <title>Filmes - Portal do Mido</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
     <header>
-        <a href="F:\Trabalhos Academicos\Portal do Mido\paginas\index.html"><img scr="" alt="Logo do site"></a>
-        <h1>Ultimas noticias do mundo dos Filmes</h1>
+        <a href="index.html"><img src="../imagens/logo.png" alt="Logo do Portal do Mido"></a>
+        <h1>Últimas notícias do mundo dos FILMES</h1>
         <h2>Aqui é onde você vê suas mais recentes notícias do mundo geek</h2>
+        <nav>
+            <ul>
+                <li><a href="animes.html">Animes</a></li>
+                <li><a href="jogos.html">Jogos</a></li>
+                <li><a href="filmes.html">Filmes</a></li>
+            </ul>
+        </nav>
+        <form id="form-busca" action="#" method="GET">
+            <input type="search" name="q" placeholder="Buscar" aria-label="Buscar notícias">
+        </form>
+        <a href="cadastro.html">Cadastre-se</a>
     </header>
-
+    <main>
+        <section class="noticias">
+            <article>
+                <h2>Filme de Elden Ring ganha data de estreia nos cinemas</h2>
+                <p class="resumo">Adaptação do famoso jogo já tem data marcada.</p>
+                <p><a href="noticias%20filmes%20e%20series/noticia1.html">Leia mais</a></p>
+            </article>
+            <article>
+                <h2>Série de fantasia estreia e conquista o público</h2>
+                <p class="resumo">Primeiro episódio teve ótima recepção nas redes sociais.</p>
+                <p><a href="noticias%20filmes%20e%20series/noticia2.html">Leia mais</a></p>
+            </article>
+            <article>
+                <h2>Sequência de ficção científica tem trailer divulgado</h2>
+                <p class="resumo">Vídeo mostra batalhas espaciais e novos personagens.</p>
+                <p><a href="noticias%20filmes%20e%20series/noticia3.html">Leia mais</a></p>
+            </article>
+            <article>
+                <h2>Homem aranha um novo dia se torna o filme mais bilionario da franquia</h2>
+                <p class="resumo">Arrecadou cerca de 2.5B mundialmente.</p>
+                <p><a href="noticias%20filmes%20e%20series/noticia4.html">Leia mais</a></p>
+            </article>
+            <article>
+                <h2>Plataforma de streaming anuncia novos filmes de animação</h2>
+                <p class="resumo">Lista inclui produções para toda a família.</p>
+                <p><a href="noticias%20filmes%20e%20series/noticia5.html">Leia mais</a></p>
+            </article>
+        </section>
+        <p id="sem-resultado" class="sem-resultado" hidden>Nenhuma notícia encontrada.</p>
+    </main>
     <footer>
         <p>&copy; 2026 Portal do Mido. Todos os direitos reservados</p>
     </footer>
+    <script src="../scripts/script.js"></script>
 </body>
 </html>

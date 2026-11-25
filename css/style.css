@@ -151,3 +151,92 @@ body > h1 {
     text-align: center;
     color: #f2c14e;
 }
+
+header form input[type="search"] {
+    padding: .4rem .7rem;
+    border: 2px solid #5b3a1e;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.sem-resultado {
+    text-align: center;
+    color: #f2c14e;
+}
+
+.destaque .data {
+    margin: 0 0 1rem;
+    font-size: .9rem;
+    color: #5b3a1e;
+}
+
+.destaque .voltar {
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.noticias .resumo {
+    margin-top: 0;
+}
+
+#form-cadastro {
+    display: grid;
+    gap: .8rem;
+    max-width: 420px;
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+    color: #2a1d10;
+    background-color: #f6ecd2;
+    border: 3px solid #f2c14e;
+    border-radius: 8px;
+}
+
+#form-cadastro label {
+    font-weight: bold;
+}
+
+#form-cadastro input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: .5rem;
+    border: 2px solid #5b3a1e;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+#form-cadastro button {
+    padding: .6rem;
+    color: #f6ecd2;
+    background-color: #d2461c;
+    border: 0;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#form-cadastro button:hover {
+    background-color: #2f8f3a;
+}
+
+#mensagem {
+    min-height: 1.2rem;
+    margin: 0;
+    font-weight: bold;
+}
+
+#mensagem.erro { color: #b00020; }
+#mensagem.ok { color: #1c5a22; }
+
+.voltar-cadastro {
+    text-align: center;
+}
+
+.voltar-cadastro a {
+    color: #f2c14e;
+}
+
+@media (max-width: 600px) {
+    header { padding: 1rem; }
+    header > a:not(:first-child) { margin-left: 0; }
+}
